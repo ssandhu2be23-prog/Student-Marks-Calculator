@@ -2,7 +2,7 @@
 
 
 
-A simple Python project to calculate student average marks.
+A simple Python project to calculate student average and total marks.
 
 
 
